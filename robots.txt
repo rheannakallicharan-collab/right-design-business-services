@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rheannakallicharan-collab.github.io/right-design-business-services/sitemap.xml
