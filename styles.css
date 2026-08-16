@@ -1,0 +1,13 @@
+
+.brand-logo {
+  width: 54px; height: 54px; object-fit: cover; border-radius: 50%;
+  background: #fff; border: 1px solid #e7e9f0;
+}
+.hero-logo-wrap {
+  background: #fff; border-radius: 20px; padding: 10px;
+  margin-bottom: 22px; display: flex; justify-content: center;
+}
+.hero-logo {
+  display: block; width: min(100%, 300px); aspect-ratio: 1 / 1;
+  object-fit: contain; border-radius: 18px;
+}
